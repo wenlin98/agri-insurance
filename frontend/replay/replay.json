@@ -1,0 +1,7 @@
+{
+  "endpoint": "/v1/replay/chunks",
+  "pages": {
+    "apply": "/m/order/apply",
+    "result": "/m/order/payment-success"
+  }
+}
