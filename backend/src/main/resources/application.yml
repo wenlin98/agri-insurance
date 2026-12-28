@@ -22,3 +22,8 @@ spring:
 app:
   demo-enabled: ${DEMO_ENABLED:false}
   mock-upstream-enabled: ${MOCK_UPSTREAM_ENABLED:false}
+  replay:
+    enabled: ${REPLAY_ENABLED:false}
+    app-id: ${REPLAY_APP_ID:agri-insurance-test}
+    origin: ${REPLAY_ORIGIN:}
+    reader-token: ${REPLAY_READER_TOKEN:}
